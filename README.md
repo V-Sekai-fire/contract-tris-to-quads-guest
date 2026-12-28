@@ -15,6 +15,12 @@ Verified against a known-optimal fixture, not just internal consistency: a flat 
 ## Build and run
 
 ```sh
+tools/build.sh --out build
+```
+
+This writes the ELF with a list of the commits it was built against and the licences of what is linked into it. `CC_RISCV64` names the compiler, by default `riscv64-linux-gnu-gcc-14`.
+
+```sh
 cd core/lean && lake build && lake exe tris_to_quads_test
 ```
 
