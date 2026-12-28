@@ -43,7 +43,7 @@ jobs:
           print('sandbox_variant OK:', d)
           "
           for fn in tq_load_mesh tq_solve tq_dissolved_edge_at; do
-            riscv64-linux-gnu-objdump -t tris_to_quads.elf | grep -q "GLOBAL.*$fn" || { echo "MISSING $fn"; exit 1; }
+            riscv64-linux-gnu-readelf -sW tris_to_quads.elf | grep -q "GLOBAL.*$fn" || { echo "MISSING $fn"; exit 1; }
           done
       - uses: actions/upload-artifact@v4
         with:
