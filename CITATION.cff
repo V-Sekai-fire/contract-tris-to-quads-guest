@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "contract-tris-to-quads"
+title: "contract-tris-to-quads-guest"
 authors:
   - family-names: Lee
     given-names: "K. S. Ernest (iFire)"
 license: MIT
-repository-code: "https://github.com/V-Sekai-fire/contract-tris-to-quads"
+repository-code: "https://github.com/V-Sekai-fire/contract-tris-to-quads-guest"
 references:
   - type: software
     title: "Optimized Tris to Quads Converter"
